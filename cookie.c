@@ -10,10 +10,11 @@ void pwned() {
 
 void illustration() {
 	uint64_t cookie = 0x3a91cc0de2b10c00;
-        void *s[3];	
-	int local;
-	//s[3] = 0xf001ed00;
-	s[5] = (void *)pwned;
+        void *s[1];	
+	s[0] = 0x0;
+//	s[1] = 0xf001ed00;
+	s[2] = 0x4a4a4a4a;
+	s[3] = (void *)pwned;
 	assert(cookie == 0x3a91cc0de2b10c00);
 	return;
 }
